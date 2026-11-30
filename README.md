@@ -36,6 +36,8 @@ Some details worth a look:
 
 ## Getting started
 
+Requires Node.js 24 or newer (see `engines` in `package.json`).
+
 ```bash
 npm install
 npm run dev        # http://127.0.0.1:5182
@@ -66,4 +68,6 @@ src/
 
 This is a demo project: all guests, reservations and properties are fictional. Property photos are from [Unsplash](https://unsplash.com).
 
-© 2026 Danilo Lukić. All rights reserved.
+## License
+
+No license has been specified. © 2026 Danilo Lukić, all rights reserved.
